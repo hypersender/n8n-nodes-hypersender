@@ -10,6 +10,8 @@
 
 The official [n8n](https://n8n.io) community node for the Hypersender WhatsApp API, SMS API, and OTP API. Send WhatsApp messages from your own number, send SMS from your own Android phone, send and verify OTP codes, and start workflows when a message arrives, without writing HTTP requests.
 
+Hypersender lives at [hypersender.com](https://hypersender.com). For a walkthrough, read the [n8n WhatsApp integration guide](https://hypersender.com/en/blog/n8n-whatsapp).
+
 It adds two nodes:
 
 - **Hypersender**: every WhatsApp, SMS and OTP action that works with an instance token
@@ -23,7 +25,7 @@ In n8n, open **Settings → Community Nodes → Install** and enter:
 n8n-nodes-hypersender
 ```
 
-Then create a **Hypersender API** credential with the **Instance Type** (WhatsApp or SMS), the **Instance ID**, and the instance's **API Key (Bearer Token)** from the [Hypersender dashboard](https://app.hypersender.com). Create one credential per instance.
+Then create a **Hypersender API** credential with the **Instance Type** (WhatsApp or SMS), the **Instance ID**, and the instance's **API Key (Bearer Token)** from the [Hypersender dashboard](https://app.hypersender.com). Create one credential per instance. Plans are listed on the [pricing page](https://hypersender.com/en/whatsapp-api-pricing).
 
 A WhatsApp auto-reply is two nodes: **Hypersender Trigger** (event `message.any`) → **Hypersender** (WhatsApp Message → Send Text). Chat ID already points at the sender, so you only type the reply.
 
