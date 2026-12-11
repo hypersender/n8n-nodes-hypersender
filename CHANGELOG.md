@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.2
 
 - OTP Send Code: fixed 422 errors. The API requires an app name and the `useNumber`, `useLetter` and `allCapital` options, which were optional or missing. App Name is now a required field, and a new Capital Letters Only option was added.
 - OTP Create Sign-In Link: fixed 422 errors. App Name, Success Callback URL and Failed Callback URL are now required fields. The expiry (30 minutes) and the four messages are sent by default and can be changed under Additional Fields.
