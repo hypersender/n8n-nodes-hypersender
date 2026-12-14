@@ -91,6 +91,7 @@ export class HypersenderTrigger implements INodeType {
 				name: 'ignoreFromMe',
 				type: 'boolean',
 				default: true,
+				required: true,
 				description:
 					'Whether to skip WhatsApp messages sent from your own number, so a reply workflow does not answer itself',
 			},

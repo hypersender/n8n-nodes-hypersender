@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Hypersender Trigger: Ignore My Own Messages is marked required, as the n8n community node scanner expects. The toggle works as before.
+
 ## 0.1.2
 
 - OTP Send Code: fixed 422 errors. The API requires an app name and the `useNumber`, `useLetter` and `allCapital` options, which were optional or missing. App Name is now a required field, and a new Capital Letters Only option was added.
