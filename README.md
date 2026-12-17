@@ -10,7 +10,7 @@
 
 The official [n8n](https://n8n.io) community node for the Hypersender WhatsApp API, SMS API, and OTP API. Send WhatsApp messages from your own number, send SMS from your own Android phone, send and verify OTP codes, and start workflows when a message arrives, without writing HTTP requests.
 
-Hypersender lives at [hypersender.com](https://hypersender.com). For a walkthrough, read the [n8n WhatsApp integration guide](https://hypersender.com/en/blog/n8n-whatsapp).
+Hypersender lives at [hypersender.com](https://hypersender.com/en). For a walkthrough, read the [n8n WhatsApp integration guide](https://hypersender.com/en/blog/n8n-whatsapp).
 
 It adds two nodes:
 
@@ -35,6 +35,8 @@ You can find the official documentation at [Hypersender n8n Documentation](https
 
 - [Actions](https://docs.hypersender.com/v2/packages-and-sdks/n8n/actions): every operation of the Hypersender node
 - [Trigger](https://docs.hypersender.com/v2/packages-and-sdks/n8n/trigger): events, automatic webhook setup, and the auto-reply example
+- [HubSpot WhatsApp Integration](https://hypersender.com/en/uses/hubspot-whatsapp-integration): trigger WhatsApp notifications from CRM workflows
+- [All Integrations](https://hypersender.com/en/integrations): n8n, Zapier, Shopify, Zid, and MCP
 
 ## Changelog
 
